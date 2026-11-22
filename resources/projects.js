@@ -284,6 +284,14 @@ const PROJECTS = {
 		date: "April 22, 2016",
 		description: "clipPather is a constantly evolving Javascript tool for drawing with CSS clip-paths."
 	},
+	cloudcontrol: {
+		skipRandom: true,
+		name: "Cloud Control",
+		size: "medium",
+		tags: ["game","card","multiplayer","tabletop","collaboration"],
+		date: "November 6, 2026",
+		description: "Players compete to construct their country by controlling the weather. Harness the wind, rain, snow, hail, and lightning to power your civilization and earn victory."
+	},
 	clouds: {
 		skipRandom: true,
 		hidden: true,
