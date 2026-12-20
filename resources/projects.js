@@ -692,7 +692,7 @@ const PROJECTS = {
 		date: "January 19, 2023",
 		description: "A picture's worth 10,000 letters in this image-to-text converter. It's real-time ASCII art for your camera."
 	},
-	"improv-able": {
+	improvable: {
 		skipRandom: true,
 		name: "Improv-able",
 		size: "medium",
