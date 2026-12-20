@@ -252,7 +252,7 @@
 		function buildProject(project) {
 			try {
 				// id
-					let id = project.name.toLowerCase().replace(/[^a-z0-9]/g,"")
+					let id = project.name.toLowerCase().replace(/[^a-z0-9\-_]/g,"")
 
 				// container link
 					let element = document.createElement("a")

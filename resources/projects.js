@@ -692,6 +692,14 @@ const PROJECTS = {
 		date: "January 19, 2023",
 		description: "A picture's worth 10,000 letters in this image-to-text converter. It's real-time ASCII art for your camera."
 	},
+	"improv-able": {
+		skipRandom: true,
+		name: "Improv-able",
+		size: "medium",
+		tags: ["game","card","multiplayer","tabletop","collaboration"],
+		date: "November 24, 2026",
+		description: "In this co-op card game, players simultaneously play notes across modes, using their Musician abilities to make memorable Moments for the crowd."
+	},
 	infinitesnake: {
 		name: "Infinite Snake",
 		size: "small",
